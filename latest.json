@@ -1,8 +1,8 @@
 {
-    "versao":  "2.82.0.9",
+    "versao":  "2.85.0.0",
     "url_pacote":  "https://github.com/SOSISTEMAS/sos-releases/releases/download/latest-exe/SOS-Win64.zip",
-    "sha256":  "14056ce3daf177721c01418a13eec4ed5a73c617815bd6d889df7d1b09ebb0d4",
+    "sha256":  "d78bef4f1b5cacf9a0a1f8cabc5b0a6594b856b8f55ae8d548f5a17c4752806f",
     "obrigatorio":  true,
-    "notas":  "Fortes FS: valores do arquivo batem com a SEFAZ e o SIGA do contador - entradas pelo XML do manifesto (com FCP-ST) e itens da NFC-e pelo XML autorizado; geracao do arquivo bem mais rapida.",
-    "tamanho_mb":  58.6
+    "notas":  "Visual novo do PDV, PDV Express, caixa, financeiro, estoque, relatorios, NF-e e cadastros. Junta numa versao so as linhas 2.82 (Fortes/SIGA), 2.83 (TEF e canario SM) e 2.84 (Reajuste de Preco novo e aviso de produto nao encontrado no PDV).",
+    "tamanho_mb":  59
 }
