@@ -1,8 +1,8 @@
 {
-    "versao":  "2.85.0.0",
+    "versao":  "2.86.0.0",
     "url_pacote":  "https://github.com/SOSISTEMAS/sos-releases/releases/download/latest-exe/SOS-Win64.zip",
-    "sha256":  "d78bef4f1b5cacf9a0a1f8cabc5b0a6594b856b8f55ae8d548f5a17c4752806f",
+    "sha256":  "c253e261da112f229fdc5be2841712972a46c2681045bef055f5f08c01f6f460",
     "obrigatorio":  true,
-    "notas":  "Visual novo do PDV, PDV Express, caixa, financeiro, estoque, relatorios, NF-e e cadastros. Junta numa versao so as linhas 2.82 (Fortes/SIGA), 2.83 (TEF e canario SM) e 2.84 (Reajuste de Preco novo e aviso de produto nao encontrado no PDV).",
+    "notas":  "Correcao NFC-e/NF-e: espera ate 30 s pela resposta da SEFAZ (antes 5 s). Resolve o erro 12002 TimeOut de Requisicao quando o servidor SVRS fica lento. Base: 2.85.",
     "tamanho_mb":  59
 }
