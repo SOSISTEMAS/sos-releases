@@ -1,8 +1,8 @@
 {
-    "versao":  "2.86.0.0",
+    "versao":  "2.87.0.0",
     "url_pacote":  "https://github.com/SOSISTEMAS/sos-releases/releases/download/latest-exe/SOS-Win64.zip",
-    "sha256":  "c253e261da112f229fdc5be2841712972a46c2681045bef055f5f08c01f6f460",
+    "sha256":  "713c7bacbcb5aa13b9053aa114517b1e9127865350afe78f5b29275c819f2acb",
     "obrigatorio":  true,
-    "notas":  "Correcao NFC-e/NF-e: espera ate 30 s pela resposta da SEFAZ (antes 5 s). Resolve o erro 12002 TimeOut de Requisicao quando o servidor SVRS fica lento. Base: 2.85.",
+    "notas":  "PDV Express de cara nova (rodape com foto do cliente, atalhos Ctrl+J) e pagamento rapido F6 (P Pix, D Dinheiro, C Credito, B Debito). NFC-e recusada por cadastro mostra o produto e o campo; emitir depois em Alterar Cupom \u003e F5. Base: 2.86.",
     "tamanho_mb":  59
 }
